@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RustyBolt Shop Manager — Shop Software Without the Monthly Bill</title>
-<meta name="description" content="RustyBolt Shop Manager is full shop-management software for automotive, heavy equipment and fleet shops. Buy it once for $250 and own it. No monthly fees.">
+<meta name="description" content="RustyBolt Shop Manager is full shop-management software for automotive, heavy equipment and fleet shops: repair orders, estimates with online approval, invoices, payments, parts, labor guide and more. Buy it once and own it. No required monthly fees.">
 <meta property="og:title" content="RustyBolt Shop Manager">
 <meta property="og:description" content="Full shop-management software for auto, heavy equipment and fleet shops. Buy it once. Own it. No monthly fees.">
 <meta property="og:url" content="https://rustyboltsoftware.com/">
@@ -158,6 +158,21 @@
   footer{background:var(--steel);color:var(--on-dark-muted);padding:40px 0;font-size:.92rem}
   footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
   footer a{color:var(--on-dark)}
+  footer .links{display:flex;gap:16px;flex-wrap:wrap}
+
+  /* online + pricing extras (Nov 2026) */
+  .online{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .soon{display:inline-block;font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:.72rem;background:var(--rust);color:#fff;padding:2px 8px;border-radius:4px;vertical-align:middle;margin-left:6px}
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+  .plans .box{max-width:none;margin:0;display:flex;flex-direction:column}
+  .plans .inner{flex:1;display:flex;flex-direction:column}
+  .plans .inner ul{flex:1}
+  .plans .box.alt{border-color:var(--line)}
+  .plans .box.alt .top{background:var(--steel-2)}
+  .pricing .price .was{font-size:1.4rem;color:var(--on-dark-muted);text-decoration:line-through;margin-left:6px}
+  .pricing .btn + .btn{margin-top:10px}
+  .btn-line{border-color:var(--steel);color:var(--ink)}
+  @media(max-width:960px){.plans{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -171,6 +186,7 @@
     <nav>
       <a href="#features">Features</a>
       <a href="#who">Who it's for</a>
+      <a href="#online">Online</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
       <a class="btn btn-rust" href="#pricing">Buy now</a>
@@ -184,28 +200,28 @@
       <div>
         <div class="eyebrow">RustyBolt Shop Manager</div>
         <h1>Run your shop.<br><em>Stop renting</em> your software.</h1>
-        <p class="lead">Full shop-management software for automotive, heavy equipment and fleet shops — work orders, estimates, invoices, parts and customers in one place. Buy it once. It's yours.</p>
+        <p class="lead">Full shop-management software for automotive, heavy equipment and fleet shops — repair orders, estimates customers approve online, invoices, payments, parts and a built-in labor guide in one place. Buy it once. It's yours.</p>
         <div class="ctas">
-          <a class="btn btn-rust" href="#pricing">Get it for $250</a>
+          <a class="btn btn-rust" href="#pricing">Founding shops: $299</a>
           <a class="btn btn-ghost" href="#features">See what it does</a>
         </div>
-        <p class="fine">One-time purchase · Runs on your shop PC · Built in Michigan</p>
+        <p class="fine">One-time purchase · 14-day free trial · Runs on your shop PC · Built in Michigan</p>
       </div>
 
       <div class="mock" aria-label="Illustration of the RustyBolt Shop Manager dashboard">
         <div class="bar"><i></i><i></i><i></i><span>RustyBolt Shop Manager</span></div>
         <div class="body">
           <div class="side">
-            <div class="on">Dashboard</div><div>Work Orders</div><div>Estimates</div><div>Invoices</div><div>Customers</div><div>Units</div><div>Parts</div>
+            <div class="on">Today</div><div>Board</div><div>Repair orders</div><div>Customers</div><div>Equipment</div><div>Parts</div><div>Reports</div>
           </div>
           <div class="main">
             <div class="kpis">
-              <div class="kpi">Open WOs<b>14</b></div>
+              <div class="kpi">Open ROs<b>14</b></div>
               <div class="kpi">Today<b>$4,820</b></div>
               <div class="kpi">Low stock<b>6</b></div>
             </div>
             <table>
-              <thead><tr><th>WO #</th><th>Unit</th><th>Status</th></tr></thead>
+              <thead><tr><th>RO #</th><th>Unit</th><th>Status</th></tr></thead>
               <tbody>
                 <tr><td>2041</td><td>'19 F-250</td><td><span class="tag t-prog">In progress</span></td></tr>
                 <tr><td>2040</td><td>CAT 320 Excavator</td><td><span class="tag t-wait">Waiting parts</span></td></tr>
@@ -220,7 +236,7 @@
     </div>
   </section>
 
-  <div class="strip"><div class="wrap"><span>No monthly fees</span><span>Auto · Heavy Equipment · Fleet</span><span>Your data stays in your shop</span></div></div>
+  <div class="strip"><div class="wrap"><span>No required monthly fees</span><span>Auto · Heavy Equipment · Fleet</span><span>Your data stays in your shop</span></div></div>
 
   <section class="problem">
     <div class="wrap">
@@ -242,16 +258,16 @@
         </div>
         <div class="card win">
           <h3>RustyBolt Shop Manager</h3>
-          <div class="big">$550</div>
+          <div class="big">$749</div>
           <ul>
-            <li>Year 1 (purchase + updates) <b>$250</b></li>
-            <li>Year 2 updates &amp; support <b>$150</b></li>
-            <li>Year 3 updates &amp; support <b>$150</b></li>
+            <li>Year 1 (license + updates) <b>$499</b></li>
+            <li>Year 2 updates &amp; support <b>$125</b></li>
+            <li>Year 3 updates &amp; support <b>$125</b></li>
             <li>Stop renewing <b>Keep using it</b></li>
           </ul>
         </div>
       </div>
-      <p class="cost-note">*Example based on a $200/month subscription over three years. Your current software may cost more or less.</p>
+      <p class="cost-note">*Example based on a $200/month subscription over three years. Your current software may cost more or less. Founding shops pay $299 for the license, so $549 over three years. Shop Manager Online is optional.</p>
     </div>
   </section>
 
@@ -263,12 +279,18 @@
         <p>Built by someone who knows shops — no bloat, no upsell screens, just the work.</p>
       </div>
       <div class="grid">
-        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6l1 2h3v16H5V5h3z"/><path d="M9 12h6M9 16h4"/></svg></div><h3>Work orders</h3><p>Open, assign and track jobs from write-up to ready, with labor, parts and notes on every ticket.</p></div>
-        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div><h3>Estimates &amp; invoices</h3><p>Turn an estimate into a work order and a work order into an invoice without retyping a thing.</p></div>
-        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg></div><h3>Parts inventory</h3><p>Know what's on the shelf, what it cost and when to reorder. Import your existing parts list to get started fast.</p></div>
-        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6"/><path d="M17 11h5M19.5 8.5v5"/></svg></div><h3>Customers</h3><p>Contact info, history and every job you've ever done for them, a click away.</p></div>
-        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 16V9l2-4h9l3 4h3v7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/></svg></div><h3>Vehicles &amp; equipment</h3><p>Pickups, semis, excavators, skid steers — track units by VIN or serial with full service history.</p></div>
-        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20h8M12 16v4"/></svg></div><h3>Runs on your PC</h3><p>Simple Windows installer. Your shop's data lives on your machine, not on someone else's server.</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6l1 2h3v16H5V5h3z"/><path d="M9 12h6M9 16h4"/></svg></div><h3>Repair orders &amp; the board</h3><p>Write up, approve, work and close every job on one repair order, with labor, parts, fees and notes. A shop board and tech floor show what's in each stage.</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div><h3>Estimates approved online</h3><p>Email an estimate and the customer approves or declines each job from their phone. Their answer lands on the repair order. Declined work is kept for follow-up.</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></div><h3>Invoices &amp; payments</h3><p>Invoices, receipts, deposits, store credit and accounts receivable. Take cash, check or card; with Shop Manager Online, add Pay now links and card readers at the counter.</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg></div><h3>Parts, barcodes &amp; POs</h3><p>Inventory with bins, reorder points and crosses. Print barcode labels, scan parts in and out, count stock, write purchase orders and read parts quotes from a vendor's PDF.</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg></div><h3>Built-in labor guide</h3><p>Labor times for 1990–2025 vehicles, plus your own times for the jobs you do most. Prices labor right from the first estimate.</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></div><h3>Inspections</h3><p>Digital inspections with photos. Rate items now, soon or OK, and turn findings into recommended jobs with one click.</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 16V9l2-4h9l3 4h3v7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/></svg></div><h3>Customers &amp; equipment</h3><p>Pickups, semis, excavators, skid steers: track units by VIN or serial with hours, notes and full service history, and every job you've done for the customer.</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H5l-1 4z"/><path d="M8 9h8M8 12h5"/></svg></div><h3>Reminders &amp; automations</h3><p>Service-due reminders, appointment confirmations, declined-work follow-ups and review requests sent automatically. Customers can reply STOP.</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3>Reports &amp; profit</h3><p>Sales, gross profit, car count, close ratio, parts usage, slow stock, tech commissions and side-by-side period comparisons. Print any of them.</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6"/><path d="M17 11h5M19.5 8.5v5"/></svg></div><h3>Your team, your rules</h3><p>Logins for advisors, techs and parts, each with the pages and permissions you choose. Time clock, schedule, shop chat and alerts keep everyone in step.</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></div><h3>Counter sales &amp; locations</h3><p>Ring up parts over the counter in seconds. Running more than one location? Move stock between shops and see what each has.</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20h8M12 16v4"/></svg></div><h3>Runs on your PC</h3><p>One-click Windows installer. Your shop's data lives on your computer, with nightly backups, not on someone else's server. Bring your parts and customers over from a spreadsheet or Tekmetric.</p></div>
       </div>
     </div>
   </section>
@@ -288,29 +310,81 @@
     </div>
   </section>
 
+  <section class="online" id="online">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Optional: Shop Manager Online</div>
+        <h2>Reach your shop and your customers from anywhere</h2>
+        <p>The software runs on your shop PC and works on its own. Add Shop Manager Online when you want these, and cancel anytime.</p>
+      </div>
+      <div class="grid">
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg></div><h3>Send with Shop Manager</h3><p>Email estimates, invoices and reminders with no email setup. Customer replies come back into Shop Manager.</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div><h3>Pay now &amp; card readers</h3><p>Customers pay invoices and deposits by card, Apple Pay, Google Pay or bank transfer, or tap a card reader at the counter. Money goes to your own Stripe account.</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><h3>Remote access</h3><p>Open Shop Manager from home or your phone, in any browser, at your shop's own web address.</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19 10a4 4 0 0 1 0 8z"/><path d="M12 12v6M9 15l3 3 3-3"/></svg></div><h3>Cloud backup</h3><p>A locked copy of your shop's data off-site every night, so a dead computer doesn't take your records with it.</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg></div><h3>Two-way texting <span class="soon">Coming soon</span></h3><p>Text customers from your shop's own number: estimate links, Pay now links, "your truck is ready". Their replies show up next to their emails.</p></div>
+        <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg></div><h3>Free during your trial</h3><p>Email, remote access and cloud backup work during the 14-day free trial, so you can try everything before you buy.</p></div>
+      </div>
+    </div>
+  </section>
+
   <section class="pricing" id="pricing">
     <div class="wrap">
       <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
         <div class="eyebrow">Pricing</div>
         <h2>One price. No surprises.</h2>
-        <p>Buy it once and keep it forever. Renew updates and support only if you want them.</p>
+        <p>Buy it once and keep it forever. Renew updates and support only if you want them. Shop Manager Online is optional.</p>
       </div>
-      <div class="box">
-        <div class="top">
-          <h3>RustyBolt Shop Manager</h3>
-          <div class="price">$250 <small>ONE TIME</small></div>
+      <div class="plans">
+        <div class="box">
+          <div class="top">
+            <h3>Shop Manager license</h3>
+            <div class="price">$499 <small>ONE TIME</small></div>
+          </div>
+          <div class="inner">
+            <ul>
+              <li>Full software license, yours to keep forever</li>
+              <li>Repair orders, estimates, invoices, parts, labor guide, inspections, reports and more</li>
+              <li>1 year of updates and support included</li>
+              <li>One-click Windows installer, unlimited users at your location</li>
+              <li>14-day free trial first; full refund within 30 days</li>
+            </ul>
+            <div class="renew"><b>After year one:</b> updates &amp; support renew at <b>$125/year</b>, and you can cancel anytime. Don't renew and the software keeps working; you just won't get new versions or support.</div>
+            <a class="btn btn-rust" href="https://buy.stripe.com/6oU7sKckRbQQb8hddw2Fa08">Buy Shop Manager — $499</a>
+          </div>
         </div>
-        <div class="inner">
-          <ul>
-            <li>Full software license — yours to keep forever</li>
-            <li>Work orders, estimates, invoices, parts, customers &amp; units</li>
-            <li>1 year of updates and support included</li>
-            <li>Windows installer for your shop PC</li>
-            <li>No monthly fees, ever</li>
-          </ul>
-          <div class="renew"><b>After year one:</b> renew updates &amp; support for <b>$150/year</b> — totally optional. Don't renew and the software keeps working; you just won't get new updates or support.</div>
-          <!-- Replace # with your Stripe Payment Link (Stripe Dashboard → Payment Links) -->
-          <a class="btn btn-rust" href="#">Buy RustyBolt Shop Manager — $250</a>
+        <div class="box">
+          <div class="top">
+            <h3>Founding shop price</h3>
+            <div class="price">$299 <small>ONE TIME</small> <span class="was">$499</span></div>
+          </div>
+          <div class="inner">
+            <ul>
+              <li>Everything in the full license</li>
+              <li>For the first 20 shops only</li>
+              <li>1 year of updates and support included</li>
+              <li>Same 14-day trial and 30-day refund</li>
+            </ul>
+            <div class="renew"><b>After year one:</b> updates &amp; support renew at <b>$125/year</b>, and you can cancel anytime.</div>
+            <a class="btn btn-rust" href="https://buy.stripe.com/3cI5kCgB7cUU5NX7Tc2Fa09">Get the founding price — $299</a>
+          </div>
+        </div>
+        <div class="box alt">
+          <div class="top">
+            <h3>Shop Manager Online <small style="font-size:.8rem">optional</small></h3>
+            <div class="price">$25 <small>/ MONTH</small></div>
+          </div>
+          <div class="inner">
+            <ul>
+              <li>Send with Shop Manager email, with replies back in the app</li>
+              <li>Pay now links and card readers (Stripe's fees plus a small 0.4% / 0.2% Shop Manager fee per payment)</li>
+              <li>Remote access from anywhere</li>
+              <li>Nightly cloud backup</li>
+              <li>Or <b>$270 a year</b> (10% off)</li>
+              <li>Two-way texting add-on, $25/month with 1,000 texts: <b>coming soon</b></li>
+            </ul>
+            <div class="renew">Turn it on any time in the program, under <b>Shop setup</b>. Cancel anytime; what you've paid for runs to the end of its month or year.</div>
+          </div>
         </div>
       </div>
     </div>
@@ -323,11 +397,14 @@
         <h2>Straight answers</h2>
       </div>
       <div class="list">
-        <details><summary>Is it really a one-time purchase?</summary><p>Yes. You pay $250 once and the software is yours. That includes your first year of updates and support.</p></details>
-        <details><summary>What happens if I don't renew?</summary><p>Nothing breaks. RustyBolt keeps running exactly as it is — you just stop receiving new updates and support. You can renew any time for $150/year.</p></details>
-        <details><summary>What do I need to run it?</summary><p>A Windows PC at your shop. Download the installer, run it, and you're up and running.</p></details>
-        <details><summary>Can I bring my data over from my current software?</summary><p>In many cases, yes — parts and customer lists exported to a spreadsheet can usually be brought in. Email us with what you're using now and we'll help you sort it out.</p></details>
-        <details><summary>Where is my data stored?</summary><p>On your own computer. Your shop's records stay in your shop.</p></details>
+        <details><summary>Is it really a one-time purchase?</summary><p>Yes. You pay $499 once ($299 for founding shops) and the software is yours. That includes your first year of updates and support. Shop Manager Online is a separate, optional subscription.</p></details>
+        <details><summary>Can I try it first?</summary><p>Yes. Every install starts with a 14-day free trial with everything working. If it isn't right for your shop, ask for a full refund within 30 days of buying.</p></details>
+        <details><summary>What happens if I don't renew?</summary><p>Nothing breaks. Shop Manager keeps running exactly as it is. You just stop receiving new versions and support. You can renew any time for $125/year.</p></details>
+        <details><summary>Do I need Shop Manager Online?</summary><p>No. The program works on its own on your shop PC. Online adds email without any setup, Pay now links and card readers, remote access and cloud backup, for $25 a month or $270 a year. Turn it on or off any time.</p></details>
+        <details><summary>What do I need to run it?</summary><p>A Windows PC at your shop. Download the installer, run it, and you're up and running. Other computers, tablets and phones at the shop open it in a web browser.</p></details>
+        <details><summary>Can I bring my data over from my current software?</summary><p>Yes, in most cases. Parts and customer lists from a spreadsheet import directly, and there's a built-in import for Tekmetric. Email us with what you're using now and we'll help.</p></details>
+        <details><summary>Where is my data stored?</summary><p>On your own computer, backed up every night. With Shop Manager Online, a locked copy is also kept off-site. See our <a href="/privacy.html">privacy policy</a>.</p></details>
+        <details><summary>When is texting coming?</summary><p>Two-way texting is being finished now. It will be a $25/month add-on to Shop Manager Online with 1,000 texts a month, from your shop's own number. Email us if you'd like to be first in line.</p></details>
         <details><summary>How do I get support?</summary><p>Email <a href="mailto:admin@rustyboltsoftware.com">admin@rustyboltsoftware.com</a> and you'll hear back from a real person.</p></details>
       </div>
     </div>
@@ -336,7 +413,7 @@
   <section class="cta">
     <div class="wrap">
       <h2>Quit renting. Start owning.</h2>
-      <p>RustyBolt Shop Manager — $250, one time.</p>
+      <p>RustyBolt Shop Manager — $499 one time, $299 for founding shops. Try it free for 14 days.</p>
       <a class="btn" href="#pricing">Buy now</a>
       <a class="btn alt" href="mailto:admin@rustyboltsoftware.com?subject=RustyBolt%20Shop%20Manager%20question">Ask a question</a>
     </div>
@@ -346,7 +423,7 @@
 <footer>
   <div class="wrap">
     <div>© <span id="yr">2026</span> RustyBolt Software LLC · Made in Michigan</div>
-    <div><a href="mailto:admin@rustyboltsoftware.com">admin@rustyboltsoftware.com</a></div>
+    <div class="links"><a href="/terms.html">Terms of Sale</a><a href="/privacy.html">Privacy policy</a><a href="/sms.html">Text messages</a><a href="mailto:admin@rustyboltsoftware.com">admin@rustyboltsoftware.com</a></div>
   </div>
 </footer>
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
